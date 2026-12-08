@@ -1,5 +1,9 @@
 # boost-x-daily-20261207-2000
 
+[![make.fun · boost-x-daily-20261207-2000](https://make.fun/badge/boost-x-daily-20261207-2000.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261207-2000/akbar9696/boost-x-daily-20261207-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000/leaderboard)
+[![reward](https://make.fun/badge/boost-x-daily-20261207-2000/akbar9696/boost-x-daily-20261207-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000)
+
 Entry for the make.fun bounty
 [boost-x-daily-20261207-2000](https://make.fun/bounty/boost-x-daily-20261207-2000):
 boost make.fun's newest posts on X. Four posts of our own on X, each a quote
